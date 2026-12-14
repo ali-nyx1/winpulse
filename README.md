@@ -60,4 +60,4 @@ kontrolpc\
 
 ## Lisans
 
-Henüz belirlenmedi.
+MIT Lisansı - ayrıntılar için `LICENSE` dosyasına bakın.
