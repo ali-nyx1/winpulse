@@ -1,0 +1,12 @@
+# Çalışma zamanı kayıtları (uygulama üretir)
+logs/*.csv
+logs/*.tmp
+
+# Geçici test dosyaları
+_wp_*.ps1
+_wp_*.txt
+_menu_test_input.txt
+
+# Windows
+Thumbs.db
+desktop.ini
